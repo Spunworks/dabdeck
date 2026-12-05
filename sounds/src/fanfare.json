@@ -1,0 +1,21 @@
+{
+  "title": "Dabdeck ready: fanfare",
+  "bpm": 150,
+  "soundfont": "chip",
+  "tailSeconds": 1.0,
+  "tracks": [
+    {"name": "Horn (pulse 50%)", "program": 2, "volumeDb": 0, "pan": 0,
+     "notes": [[0,0.25,"G4",105],[0.25,0.25,"C5",108],[0.5,0.25,"E5",110],[0.75,0.75,"G5",115],[1.5,0.25,"E5",108],[1.75,0.25,"G5",112],[2,2,"C6",120]]},
+    {"name": "Shine (sine)", "program": 5, "volumeDb": -5, "pan": 0.15,
+     "shape": {"attack": 0.002, "decay": 0.6, "sustain": 0.0, "release": 0.6},
+     "notes": [[0,0.25,"G5",105],[0.25,0.25,"C6",108],[0.5,0.25,"E6",110],[0.75,0.75,"G6",115],[1.5,0.25,"E6",108],[1.75,0.25,"G6",112],[2,2,"C7",120]]},
+    {"name": "Chords (saw)", "program": 4, "volumeDb": -9, "pan": -0.15,
+     "notes": [[0.75,0.75,"C4",95],[0.75,0.75,"E4",95],[0.75,0.75,"G4",95],[2,2,"E4",105],[2,2,"G4",105],[2,2,"C5",105]]},
+    {"name": "Low drum (triangle)", "program": 3, "volumeDb": -2, "pan": 0,
+     "shape": {"attack": 0.001, "decay": 0.5, "sustain": 0.0, "release": 0.4},
+     "notes": [[1.5,0.25,"G2",100],[1.75,0.25,"G2",105],[2,2,"C3",115]]},
+    {"name": "Kit", "bank": 128, "program": 0, "drums": true, "volumeDb": -6, "pan": 0,
+     "notes": [[1.5,0.25,38,95],[1.75,0.25,38,100],[2,2,49,100]]}
+  ],
+  "masterEffects": [{"kind": "reverb", "params": {"size": 0.5, "damping": 0.5, "mix": 0.12, "preDelay": 10}}]
+}

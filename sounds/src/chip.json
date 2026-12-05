@@ -1,0 +1,16 @@
+{
+  "title": "Dabdeck ready: chip",
+  "bpm": 170,
+  "soundfont": "chip",
+  "tailSeconds": 0.3,
+  "tracks": [
+    {"name": "Lead (pulse 25%)", "program": 1, "volumeDb": 0, "pan": 0,
+     "notes": [[0,0.25,"C5",110],[0.25,0.25,"E5",110],[0.5,0.25,"G5",112],[0.75,0.25,"C6",114],[1,0.5,"E6",116],[1.5,0.25,"C6",112],[1.75,0.25,"E6",116],[2,1.5,"G6",122]]},
+    {"name": "Harmony (pulse 12.5%)", "program": 0, "volumeDb": -4, "pan": 0.2,
+     "notes": [[1,0.5,"C6",100],[1.5,0.25,"G5",98],[1.75,0.25,"C6",102],[2,1.5,"E6",108]]},
+    {"name": "Bass (triangle)", "program": 3, "volumeDb": -2, "pan": 0,
+     "notes": [[0,1,"C3",110],[1,1,"G3",110],[2,1.5,"C4",115]]},
+    {"name": "Kit", "bank": 128, "program": 0, "drums": true, "volumeDb": -6, "pan": 0,
+     "notes": [[0,0.25,36,105],[1,0.25,38,100],[2,1,49,100]]}
+  ]
+}

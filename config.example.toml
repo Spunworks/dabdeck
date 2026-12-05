@@ -1,0 +1,18 @@
+# Copy to config.toml and change what you like. Every line is optional.
+
+start_hotkey = "ctrl+alt+d"
+stop_hotkey = "ctrl+alt+shift+d"
+
+# The ready sound: a .wav file, or a folder of them (one is picked at random each session, each
+# file once before any repeats). Left out, it is the sounds/ready folder in this repo.
+# ready_sound = "C:/Windows/Media/tada.wav"
+# How many times in a row the ready sound plays.
+ready_repeat = 1
+
+# Any .wav file. An empty string turns that sound off.
+start_sound = "C:/Windows/Media/Windows Notify System Generic.wav"
+error_sound = "C:/Windows/Media/Windows Critical Stop.wav"
+
+# How many degrees under the target still counts as ready.
+ready_margin_f = 5
+ready_margin_c = 3

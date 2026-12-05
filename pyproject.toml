@@ -1,0 +1,18 @@
+[project]
+name = "dabdeck"
+version = "0.2.0"
+description = "Start a Dr. Dabber Switch session from a PC hotkey and hear a sound when it is ready (Windows, Bluetooth)."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Spunworks" }]
+keywords = ["dr-dabber", "switch2", "bluetooth", "ble", "bleak", "hotkey", "windows"]
+requires-python = ">=3.12"
+dependencies = ["bleak>=1.0"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

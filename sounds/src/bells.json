@@ -1,0 +1,27 @@
+{
+  "title": "Dabdeck ready: bells",
+  "bpm": 138,
+  "soundfont": "chip",
+  "tailSeconds": 1.2,
+  "tracks": [
+    {"name": "Bell (sine)", "program": 5, "volumeDb": 0, "pan": 0,
+     "shape": {"attack": 0.002, "decay": 0.9, "sustain": 0.0, "release": 0.9},
+     "notes": [[0,0.75,"E6",115],[0.75,0.75,"C6",110],[1.5,2,"G6",122]]},
+    {"name": "Strike (pulse 12.5%)", "program": 0, "volumeDb": -10, "pan": 0.2,
+     "shape": {"attack": 0.001, "decay": 0.12, "sustain": 0.0, "release": 0.1},
+     "notes": [[0,0.5,"E6",112],[0.75,0.5,"C6",108],[1.5,0.75,"G6",120]]},
+    {"name": "Low bell (triangle)", "program": 3, "volumeDb": -4, "pan": -0.2,
+     "shape": {"attack": 0.002, "decay": 1.2, "sustain": 0.0, "release": 1.0},
+     "notes": [[0,0.75,"C5",100],[0.75,0.75,"G4",98],[1.5,2,"C5",108]]},
+    {"name": "Chord (sine)", "program": 5, "volumeDb": -8, "pan": 0,
+     "shape": {"attack": 0.005, "decay": 1.6, "sustain": 0.0, "release": 1.2},
+     "notes": [[1.5,2,"E4",90],[1.5,2,"G4",90],[1.5,2,"C5",90],[1.5,2,"E5",90]]},
+    {"name": "Run (pulse 25%)", "program": 1, "volumeDb": -11, "pan": 0.1,
+     "shape": {"attack": 0.001, "decay": 0.15, "sustain": 0.0, "release": 0.1},
+     "notes": [[1.25,0.125,"C6",88],[1.3125,0.125,"D6",92],[1.375,0.125,"E6",96],[1.4375,0.125,"F6",100]]},
+    {"name": "Sparkle (sine)", "program": 5, "volumeDb": -4, "pan": -0.1,
+     "shape": {"attack": 0.002, "decay": 0.7, "sustain": 0.0, "release": 0.8},
+     "notes": [[1.75,0.25,"G6",98],[2,0.25,"C7",102],[2.25,1.25,"E7",106]]}
+  ],
+  "masterEffects": [{"kind": "reverb", "params": {"size": 0.6, "damping": 0.4, "mix": 0.15, "preDelay": 10}}]
+}
